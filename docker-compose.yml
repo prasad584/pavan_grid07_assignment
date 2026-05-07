@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: grid07-postgres
+    environment:
+      POSTGRES_DB: grid07
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+
+  redis:
+    image: redis:7
+    container_name: grid07-redis
+    ports:
+      - "6379:6379"

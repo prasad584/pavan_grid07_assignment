@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: grid07
+  datasource:
+    url: jdbc:postgresql://localhost:5433/grid07
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+server:
+  port: 8080
+
